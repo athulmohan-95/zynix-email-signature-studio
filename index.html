@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zynix AI | Email Signature Studio</title>
+<style>
+:root{--blue:#20449b;--orange:#f16529;--ink:#16253d;--muted:#67778d;--line:#dce3ec;--paper:#fff;--bg:#f5f7fb}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px Arial,Roboto,sans-serif;color:var(--ink)}button,input,select{font:inherit}header{background:white;border-bottom:1px solid var(--line)}.header-inner{max-width:1320px;margin:auto;padding:12px 36px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:14px}.brand img{width:132px;height:auto;display:block}.brand span{font-size:14px;font-weight:700;color:#54647a;border-left:1px solid var(--line);padding-left:14px}main{max-width:1320px;margin:auto;padding:34px 36px 52px}.intro{margin-bottom:26px}h1{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-1.4px;margin:0 0 8px;font-weight:750}p{line-height:1.55;margin:0;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(320px,1fr) minmax(420px,1.3fr);gap:24px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}.pad{padding:25px}.panel h2{font-size:20px;margin:0 0 6px;letter-spacing:-.35px}.sub{font-size:14px;margin-bottom:22px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px 14px}.field{display:flex;flex-direction:column;gap:7px;min-width:0}.wide{grid-column:1/-1}label{font-size:14px;font-weight:700;color:#34445b}label span{font-weight:400;color:var(--muted)}input,select{min-width:0;width:100%;border:1px solid #cbd5e1;background:white;border-radius:7px;padding:11px 12px;min-height:45px;color:var(--ink);outline:none}input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #20449b16}input::placeholder{color:#9aa5b4}hr{border:none;border-top:1px solid var(--line);margin:24px 0}.fine{font-size:12px;line-height:1.55;color:#778399}.faded{background:#f6f8fc;padding:14px;border-radius:8px}.faded strong{font-size:13px;color:#65748b}.faded code{display:block;overflow-wrap:anywhere;margin:7px 0;font-size:12px;color:#718198}.preview-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.live{color:#267051;font-size:13px;font-weight:700;white-space:nowrap}.live:before{content:"";width:7px;height:7px;background:#36a276;border-radius:50%;display:inline-block;margin-right:7px}.preview-wrap{background:#f3f6fa;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 24px}.mail{background:white;border:1px solid #dce3ec;border-radius:10px;overflow:hidden;box-shadow:0 3px 12px #182c4510}.mailhead{padding:13px 18px;border-bottom:1px solid #e5eaf0;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:bold;color:#41546c}.mailbody{padding:20px 19px;min-height:230px;overflow:auto}.mailbody p{font-size:14px;color:#38475a;margin-bottom:20px}.signature{min-width:0;display:flow-root}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}button{cursor:pointer;border:1px solid #cfd8e5;border-radius:8px;padding:12px 13px;background:white;color:var(--blue);font-weight:700;font-size:14px;text-align:center;transition:background .15s}button:hover{background:#eef3ff}button.primary{background:var(--blue);color:white;border-color:var(--blue);grid-column:1/-1}button.primary:hover{background:#17377f}button:focus-visible{outline:3px solid #f1652966;outline-offset:2px}button:disabled{opacity:.45;cursor:not-allowed}.status{font-size:13px;color:var(--blue);min-height:20px;margin:12px 0 0}.instructions{margin-top:15px;padding:13px 15px;background:#f6f8fc;border:1px solid #e7ecf3;border-radius:8px;font-size:13px;color:#54647a;line-height:1.55}.instructions ol{margin:6px 0 0;padding-left:20px}.instructions strong{color:#31445a}.link{font-size:13px;color:var(--blue);font-weight:700;background:none;border:none;padding:0;text-align:left}.footer{margin-top:22px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}details{margin-top:22px;border-top:1px solid var(--line);padding-top:17px}summary{cursor:pointer;color:var(--muted);font-weight:700;font-size:14px}details .field{margin-top:12px}.error{color:#a4382b}.valid{color:#267051} @media(max-width:850px){main{padding:24px 16px 40px}.header-inner{padding:10px 16px}.layout{grid-template-columns:1fr}.pad{padding:20px}.preview-wrap{padding:15px}.brand span{display:none}}@media(max-width:480px){.fields{grid-template-columns:1fr}.actions{grid-template-columns:1fr}.mailbody{padding:14px}main{padding:22px 10px 36px}.pad{padding:18px 14px}.preview-wrap{padding:8px}.brand img{width:116px}}
+</style></head><body>
+<header><div class="header-inner"><div class="brand"><img src="zynix-logo.png" alt="Zynix AI"><span>Marketing tools</span></div></div></header>
+<main><div class="intro"><h1>Email Signature Studio</h1><p>Create your Zynix AI email signature, preview it, and install it in your email client.</p></div>
+<div class="layout">
+<section class="panel pad"><h2>Your details</h2><p class="sub">Enter the details you want to include in your signature.</p>
+<form id="form"><div class="fields">
+<div class="field wide"><label for="name">Full name</label><input id="name" required autocomplete="name" placeholder="e.g. Alex Morgan"></div>
+<div class="field wide"><label for="role">Job title</label><input id="role" required autocomplete="organization-title" placeholder="e.g. Customer Success Manager"></div>
+<div class="field wide"><label for="email">Work email</label><input id="email" type="email" required autocomplete="email" placeholder="name@zynix.ai"></div>
+<div class="field"><label for="department">Department</label><select id="department" required><option value="">Select team</option><option>Marketing</option><option>Sales</option><option>Customer Success</option><option>Engineering</option><option>Product</option><option>Clinical</option><option>Operations</option><option>Leadership</option><option>Finance</option><option>HR</option><option>Other</option></select></div>
+<div class="field"><label for="phone">Phone <span>(optional)</span></label><input id="phone" type="tel" autocomplete="tel" placeholder="+1 555 0100"></div>
+<div class="field wide"><label for="calendar">Meeting link <span>(optional)</span></label><input id="calendar" type="url" placeholder="https://calendly.com/..."></div>
+</div></form>
+<hr><div class="faded"><strong>Link tracking (set automatically)</strong><code id="tracking"></code><div class="fine">Source, medium and campaign are fixed. Department is used for content tagging. The same tags are added to your meeting link if it is a Calendly link.</div></div>
+<details><summary>Advanced asset configuration</summary><div class="field"><label for="logo">Public wordmark URL <span>(optional)</span></label><input id="logo" type="url" placeholder="https://.../zynix-wordmark-tight.png"><p class="fine">The signature uses the full official wordmark, with transparent margins removed. On GitHub Pages, the hosted public URLs are generated automatically. No employee configuration is required. An administrator may optionally supply a wordmark URL in a public directory containing the matching icon PNGs. Embedded images are for local preview and may not paste into all email clients.</p></div></details>
+</section>
+<section class="panel"><div class="pad"><div class="preview-head"><h2>Live preview</h2><span class="live">Updates as you type</span></div><p class="sub" style="margin-bottom:0">Sample details are shown until you complete the form.</p></div>
+<div class="preview-wrap"><div class="mail"><div class="mailhead"><span>New message</span><span style="color:#8e9bad;font-weight:400">Email signature</span></div><div class="mailbody"><p>Regards,</p><div id="signature" class="signature"></div></div></div></div>
+<div class="pad"><h2>Use your signature</h2><p class="sub" style="margin-bottom:0">Copy the formatted signature to paste into an email or your Gmail signature settings.</p>
+<div class="actions"><button class="primary" id="copy">Copy formatted signature</button></div>
+<div id="status" class="status" aria-live="polite"></div><div class="instructions"><strong>Install in Gmail</strong><ol><li>Copy the formatted signature.</li><li>Open <a href="https://mail.google.com/mail/u/0/#settings/general" target="_blank" rel="noopener" style="color:#20449b">Gmail settings</a>, find Signature, and create a new one.</li><li>Paste into the editor, set defaults for new emails and replies/forwards, and save changes.</li></ol><p style="font-size:12px;margin-top:8px">Alternatively, paste directly at the end of an email. If images do not paste, insert them using Gmail’s image button and the public asset URLs.</p></div>
+</div></section></div>
+<div class="footer"><span>For Zynix AI team use · Form details are processed locally in your browser.</span><button class="link" id="reset">Clear form</button></div></main>
+<script>
+const el=id=>document.getElementById(id), form=el('form');const embedded={};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const val=id=>el(id).value.trim();const safeUrl=s=>{try{let u=new URL(s);return u.protocol==='https:'?u.href:''}catch{return ''}};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');function tagged(u){u.searchParams.set('utm_source','email_signature');u.searchParams.set('utm_medium','email');u.searchParams.set('utm_campaign','zynix_email_signature');if(val('department'))u.searchParams.set('utm_content',slug(val('department')));return u.href}
+function trackingUrl(){return tagged(new URL('https://www.zynix.ai/'))}
+// Calendly records UTM tags with each booking. Other schedulers are left exactly as entered.
+function meetingUrl(){const href=safeUrl(val('calendar'));if(!href)return '';const u=new URL(href);return /(^|\.)calendly\.com$/i.test(u.hostname)?tagged(u):href}
+const fields=sample=>({name:val('name')||(sample?'Alex Morgan':''),role:val('role')||(sample?'Customer Success Manager':''),email:val('email')||(sample?'alex@zynix.ai':''),phone:val('phone')||(sample&&!val('name')&&!val('role')&&!val('email')?'+1 202 555 0140':''),calendar:meetingUrl()});
+const assets=['zynix-wordmark-tight.png','zynix-phone.png','zynix-email.png','zynix-web.png','zynix-calendar.png'];
+// Optional, permanent public HTTPS directory for email image assets, e.g. a company CDN.
+// Leave empty for GitHub Pages, whose URLs are detected automatically.
+const PUBLIC_ASSET_BASE='';
+function publicAssetBase(){
+  const configured=safeUrl(PUBLIC_ASSET_BASE);
+  if(configured)return configured.endsWith('/')?configured:configured+'/';
+  if(location.protocol==='https:'&&/(^|\.)github\.io$/i.test(location.hostname)){
+    return new URL('./',location.href).href;
+  }
+  return '';
+}
+function assetUrl(asset,exported=false){
+  const hosted=safeUrl(val('logo'));
+  if(asset===assets[0]&&hosted)return hosted;
+  if(exported&&hosted)return new URL(asset,hosted).href;
+  const publicBase=publicAssetBase();
+  if(exported&&publicBase)return new URL(asset,publicBase).href;
+  return exported?(embedded[asset]||new URL(asset,location.href).href):asset;
+}
+const BLUE='#20449b',LINE='#c3cee6',TINT='#eff3fb',INK='#253049';
+const LOGO_W=180,LOGO_H=Math.round(LOGO_W*532/1482),DIVIDER_H=85;
+// Phone and email share a row only when both are short enough to keep the signature narrow.
+const ONE_ROW_LIMIT=34,WRAP_EMAIL_AT=34;
+const TABLE='<table role="presentation" cellspacing="0" cellpadding="0" border="0" style="';
+function signature(sample=false,exported=false){
+  const f=fields(sample),web=trackingUrl();
+  const text='font-family:Arial,sans-serif;font-size:13px;line-height:22px;color:'+INK+';';
+  const link=text+'text-decoration:none;';
+  const oneLine=link+'white-space:nowrap;';
+  const icon=name=>'<img src="'+esc(assetUrl('zynix-'+name+'.png',exported))+'" alt="" width="13" height="13" style="width:13px;height:13px;border:0;vertical-align:-2px;margin:0 7px 0 0">';
+  const phone=f.phone?icon('phone')+'<a href="tel:'+esc(f.phone.replace(/[^+0-9]/g,''))+'" style="'+oneLine+'">'+esc(f.phone)+'</a>':'';
+  // A very long address may wrap only after a dot or hyphen, or before the @.
+  const longEmail=f.email.length>WRAP_EMAIL_AT;
+  const emailText=longEmail?esc(f.email).replace(/([.-])(?=[^@]*@)/g,'$1<wbr>').replace('@','<wbr>@'):esc(f.email);
+  const mail=icon('email')+'<a href="mailto:'+esc(f.email)+'" style="'+(longEmail?link:oneLine)+'">'+emailText+'</a>';
+  const site=icon('web')+'<a href="'+esc(web)+'" style="'+oneLine+'">www.zynix.ai</a>';
+  const paired=!!phone&&f.phone.length+f.email.length<=ONE_ROW_LIMIT;
+  const cell=(content,extra='')=>'<td'+extra+' style="'+text+'padding:0;'+(extra?'':'white-space:nowrap;')+'">'+content+'</td>';
+  const rows=paired
+    ?'<tr><td style="'+text+'padding:0 16px 0 0;white-space:nowrap">'+phone+'</td>'+cell(mail)+'</tr><tr>'+cell(site,' colspan="2"')+'</tr>'
+    :[phone,mail,site].filter(Boolean).map(c=>'<tr><td style="'+text+'padding:0">'+c+'</td></tr>').join('');
+  const panel=TABLE+'border-collapse:separate;border-spacing:0"><tbody><tr><td bgcolor="'+TINT+'" style="background-color:'+TINT+';border-radius:10px;padding:7px 12px">'+TABLE+'border-collapse:collapse"><tbody>'+rows+'</tbody></table></td></tr></tbody></table>';
+  const wrap='max-width:300px;overflow-wrap:break-word;word-wrap:break-word;font-family:Arial,sans-serif;';
+  const name='<div style="'+wrap+'font-size:20px;line-height:26px;font-weight:bold;color:'+BLUE+'">'+esc(f.name)+'</div>';
+  const job='<div style="'+wrap+'font-size:13px;line-height:18px;color:'+INK+';padding:0 0 8px">'+esc(f.role)+'</div>';
+  const logo='<a href="'+esc(web)+'" style="display:block;width:'+LOGO_W+'px;text-decoration:none"><img src="'+esc(assetUrl(assets[0],exported))+'" alt="Zynix AI" width="'+LOGO_W+'" height="'+LOGO_H+'" style="display:block;width:'+LOGO_W+'px;height:'+LOGO_H+'px;border:0"></a>';
+  const divided=TABLE+'border-collapse:collapse"><tbody><tr><td height="'+DIVIDER_H+'" valign="middle" style="height:'+DIVIDER_H+'px;vertical-align:middle;border-left:1px solid '+LINE+';padding:0 0 0 16px">'+logo+'</td></tr></tbody></table>';
+  const meeting=f.calendar?'<tr><td colspan="2" align="center" bgcolor="'+TINT+'" style="background-color:'+TINT+';border-top:1px solid '+LINE+';border-radius:0 0 15px 15px;padding:7px 16px;font-family:Arial,sans-serif;font-size:13px;line-height:20px;text-align:center">'+icon('calendar')+'<a href="'+esc(f.calendar)+'" style="font-family:Arial,sans-serif;font-size:13px;font-weight:bold;color:'+BLUE+';text-decoration:none">Book a meeting with me</a></td></tr>':'';
+  return TABLE+'border-collapse:separate;border-spacing:0;border:1px solid '+LINE+';border-radius:16px;background-color:#ffffff;font-family:Arial,sans-serif;text-align:left"><tbody><tr><td valign="middle" align="left" style="vertical-align:middle;padding:14px 16px">'+name+job+panel+'</td><td valign="middle" align="left" style="vertical-align:middle;padding:14px 16px 14px 0">'+divided+'</td></tr>'+meeting+'</tbody></table>';
+}
+// Shrinks the on-screen preview on narrow screens. The copied signature is not affected.
+function fit(){const box=el('signature'),t=box.firstElementChild;if(!t)return;t.style.zoom='';const r=box.clientWidth/t.offsetWidth;if(r<1)t.style.zoom=r}
+function update(){el('signature').innerHTML=signature(true);el('tracking').textContent=trackingUrl().split('?')[1];fit()}
+document.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',update));window.addEventListener('resize',fit);form.addEventListener('submit',e=>e.preventDefault());
+function status(s,error=false){el('status').textContent=s;el('status').classList.toggle('error',error)}
+function ready(){for(const id of ['name','role','email'])el(id).value=val(id);if(!form.reportValidity()){status('Complete the required fields before copying.',true);return false}for(const id of ['calendar','logo'])if(val(id)&&!safeUrl(val(id))){status('Use a valid HTTPS URL for '+(id==='calendar'?'your meeting link.':'the logo.'),true);el(id).focus();return false}return true}
+const plain=()=>{let f=fields();return [f.name,f.role,f.email,f.phone,'www.zynix.ai',f.calendar].filter(Boolean).join('\n')};
+const warning=()=>safeUrl(val('logo'))||publicAssetBase()?' Verify the pasted formatting and images in Gmail.':' The logo and icons may need to be inserted separately in Gmail until public asset URLs are configured.';
+async function richCopy(){const html=signature(false,true);try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([plain()],{type:'text/plain'})})]);return true}catch{const d=document.createElement('div');d.innerHTML=html;d.style.cssText='position:fixed;left:-10000px;top:0;background:white';document.body.append(d);const range=document.createRange();range.selectNodeContents(d);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);let ok=false;try{ok=document.execCommand('copy')}catch{}sel.removeAllRanges();d.remove();return ok}}
+el('copy').onclick=async()=>{if(!ready())return;status(await richCopy()?'Formatted signature copied.'+warning():'Could not copy automatically. Select the signature preview and copy it manually.',false)};
+el('reset').onclick=()=>{form.reset();el('logo').value='';update();status('Form cleared.')};
+for(const asset of assets)fetch(asset).then(r=>r.blob()).then(b=>{const rd=new FileReader();rd.onload=()=>embedded[asset]=rd.result;rd.readAsDataURL(b)}).catch(()=>{});update();
+</script></body></html>
